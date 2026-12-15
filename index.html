@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototyping portfolio</title>
+<meta name="claude:search" content="A hardware prototyping portfolio home page that lists product design projects as tiles with renders. Each project opens an interactive 3D model with augmented reality and a manufacturing case study. Clean white and black monograph style with a yellow accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#f2f2ef);--soft:light-dark(#55554f,#b5b5ae);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#111111,#f2f2ef);--accent:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--soft)}
+.tbd{color:var(--soft);font-style:italic}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;border-bottom:1px solid var(--line)}
+nav .who{font-weight:700;text-decoration:none}
+nav .links{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav .links a{text-decoration:none;color:var(--soft)}
+nav .links a:hover,nav .links a[aria-current]{color:var(--ink)}
+@media(max-width:560px){nav .links{display:none}}
+footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:15px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-block:0"><nav class="wrap"><a class="who" href="index.html">Drew Wordell</a><span class="links"><a href="comp-magwell.html">Competition magwell</a><a href="basepad-10r.html">10-round extended basepad</a><a href="comp-basepad.html">Competition base pad</a><a href="carry-magwell.html">Carry magwell</a><a href="usp-carry-magwell.html">USP Carry magwell</a></span></nav></header>
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:end}
+.intro h1{font-size:clamp(36px,5vw,52px)}
+.intro p{margin:0;max-width:34em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.tile{text-decoration:none;display:block}
+.tile .pic{background:var(--plane);aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+.tile img{width:88%;height:auto;transition:transform .3s}
+.tile:hover img{transform:scale(1.04)}
+.tile:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.tile h3{font-size:20px;margin:14px 0 4px}
+.tile p{margin:0;color:var(--soft);font-size:15px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.how div{padding:20px 18px 0 0}
+.how b{display:block;font-size:20px;font-weight:500;margin-bottom:6px}
+.how span{color:var(--soft);font-size:15px}
+.how div:first-child b::before{content:"";display:inline-block;width:12px;height:12px;background:var(--accent);margin-right:8px}
+@media(max-width:820px){.intro,.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="wrap intro">
+    <h1>Parts I designed, prototyped and built</h1>
+    <p>Each project opens a true-scale 3D model you can place on your desk in AR, along with how it was designed, made and checked. Designed in CAD, then CNC machined, printed with Multi Jet Fusion, or printed in metal with LPBF.</p>
+  </div>
+</section>
+<section class="band" style="padding-top:0"><div class="wrap grid"><a class="tile" href="comp-magwell.html"><div class="pic"><img src="posters/comp-magwell.png" alt="Competition magwell" loading="lazy"></div><h3>Competition magwell</h3><p>6061 aluminum, black anodized · CNC machining</p></a><a class="tile" href="basepad-10r.html"><div class="pic"><img src="posters/basepad-10r.png" alt="10-round extended basepad" loading="lazy"></div><h3>10-round extended basepad</h3><p>PA11 nylon, MJF printed and dyed black · Multi Jet Fusion</p></a><a class="tile" href="comp-basepad.html"><div class="pic"><img src="posters/comp-basepad.png" alt="Competition base pad" loading="lazy"></div><h3>Competition base pad</h3><p>6061 aluminum, black anodized · CNC machining</p></a><a class="tile" href="carry-magwell.html"><div class="pic"><img src="posters/carry-magwell.png" alt="Carry magwell" loading="lazy"></div><h3>Carry magwell</h3><p>PA12 nylon, MJF printed and dyed black · Multi Jet Fusion</p></a><a class="tile" href="usp-carry-magwell.html"><div class="pic"><img src="posters/usp-carry-magwell.png" alt="USP Carry magwell" loading="lazy"></div><h3>USP Carry magwell</h3><p>A20X aluminum, LPBF printed, raw finish · Metal 3D printing</p></a></div></section>
+<section class="band" style="padding-top:0">
+  <div class="wrap how">
+    <div><b>Scan the card</b><span>Each engraved card opens its project page.</span></div>
+    <div><b>Place it in AR</b><span>Tap "View in your space" for a true-size model.</span></div>
+    <div><b>Read the build</b><span>Materials, process and revisions on each page.</span></div>
+  </div>
+</section>
+<footer class="band wrap" style="max-width:none"><span>Drew Wordell · Hardware prototyping</span><span>a.wordell@me.com</span></footer>
+</body>
+</html>
