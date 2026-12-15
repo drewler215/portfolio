@@ -147,7 +147,7 @@ td:first-child{color:var(--soft);width:42%;padding-right:12px}
   const pick=async i=>{
     const f=finishes[i];
     mv.src=await load("models/"+slug+"-"+f.id+ext);
-    if(site)mv.setAttribute("ios-src","models/"+slug+"-"+f.id+".usdz?v=2"+banner(f));
+    if(site)mv.setAttribute("ios-src","models/"+slug+"-"+f.id+".usdz?v=3"+banner(f));
     document.getElementById("mass").textContent=f.mass;
     document.getElementById("massLbl").textContent=f.massLbl;
     document.getElementById("finNote").textContent=f.note;
