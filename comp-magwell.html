@@ -132,7 +132,8 @@ td:first-child{color:var(--soft);width:42%;padding-right:12px}
     <div>
       <h2>The card in your hand</h2>
       <p>This part has its own laser-engraved card. The front is a true-scale drawing of the part. Scan the QR code on the back with an iPhone and the AR view opens straight away: the part hovers with its dimensions, callouts and spec panels around it. Drag it onto the card so it floats over its own drawing.</p>
-      <a rel="ar" class="cardbtn" href="models/comp-magwell-card.usdz?v=2"><img src="posters/comp-magwell-card-front.png" alt="" width="1" height="1" style="width:1px;height:1px;opacity:0;position:absolute">View on your card</a>
+      <a id="cardar" rel="ar" href="models/comp-magwell-card.usdz?v=2#allowsContentScaling=0" style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="posters/comp-magwell-card-front.png" alt="" width="1" height="1"></a>
+      <a class="cardbtn" href="ar/comp-magwell.html" onclick="var l=document.getElementById('cardar');if(document.createElement('a').relList.supports('ar')){event.preventDefault();l.click();}">View on your card</a>
       <p class="note" style="color:#8a8a84">iPhone or iPad. The corner marks in AR line up with the corners of the card.</p>
     </div>
     <div class="cards"><img src="posters/comp-magwell-card-front.png" alt="Front of the engraved card: a true-scale drawing of the part"><img src="posters/comp-magwell-card-back.png" alt="Back of the card with a QR code to this page"></div>
