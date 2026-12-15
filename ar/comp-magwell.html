@@ -21,8 +21,7 @@ footer a{color:#b5b5ae}
   const go = document.getElementById("go");
   const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const ar = document.createElement("a").relList.supports("ar");
-  if (ios && ar) { setTimeout(() => go.click(), 400); }
-  else { go.removeAttribute("rel"); go.href = "../comp-magwell.html"; go.querySelector("b").textContent = "Open the project page"; go.querySelector("span").textContent = "AR opens on iPhone or iPad. On this device, see the 3D model on the project page."; }
+  if (!(ios && ar)) { go.removeAttribute("rel"); go.href = "../comp-magwell.html"; go.querySelector("b").textContent = "Open the project page"; go.querySelector("span").textContent = "AR opens on iPhone or iPad. On this device, see the 3D model on the project page."; }
 }
 </script>
 </body></html>
